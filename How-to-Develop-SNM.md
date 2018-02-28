@@ -1,3 +1,14 @@
+## Run tests
+
+You can run the testsuite via
+
+```
+nix-build tests/intern.nix
+nix-build tests/extern.nix
+```
+
+## Nixops
+
 You can test the setup via `nixops`. After installation, do
 
 ```
@@ -12,6 +23,7 @@ You can then test the server via e.g. `telnet`. To log into it, use
 nixops ssh -d mail mailserver
 ```
 
+## Imap
 To test imap manually use
 
 ```
