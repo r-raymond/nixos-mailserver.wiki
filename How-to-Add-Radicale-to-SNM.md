@@ -1,6 +1,6 @@
 Configuration by @dotlambda
 
-```
+```nix
 { config, pkgs, lib, ... }:
 
 with lib;
